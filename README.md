@@ -1,26 +1,28 @@
-# BUSINESS CONTROL V4 — Bilingual local edition
+# BUSINESS CONTROL PRO — release candidate
 
-A mobile-responsive, Spanish/English prototype for managing a small business and personal finances in separate workspaces.
+A mobile-friendly business and personal finance workspace.
 
-## Included
-- Business and Personal workspaces.
-- Spanish / English interface.
-- Quick entry for income, expenses, sales, purchases, transfers and reserves.
-- Customer CRM with automatic customer creation on a sale, purchase history, product interests and editable customer segments.
-- Product list with unit cost, price and stock; sales can reduce stock when the product name matches.
-- Bills, due dates, payment status, debt and receivable tracking.
-- Overview, cash position estimate, CSV export and JSON backup/restore.
-- Feature guide explaining each module in both languages.
+## Included workflows
+- Product catalog, inventory on hand, stock receipts and weighted-average unit cost.
+- Sales linked to products and customers; sales reduce stock and calculate merchandise cost, gross profit, delivery/other costs and net estimate.
+- Customer CRM with type, status, interests, contact information and purchase history.
+- Business operating expenses and separate personal ledger.
+- Delivery instructions, map lookup and share sheet / WhatsApp handoff.
+- Supplier directory.
+- Customer receivables from unpaid/part-paid sales; payment history and balances.
+- Payables/debts with due dates and partial payments.
+- CSV exports and JSON backup/restore.
+- Spanish/English selector, contextual help, mobile navigation and installable PWA shell.
 
-## Run
-Upload `index.html`, `manifest.webmanifest`, and `sw.js` to the root of a static host such as GitHub Pages. Open the published site on your phone. It stores data in that browser's local storage.
+## Important limitations (transparent)
+- Data is stored in this browser using localStorage. It does not sync between devices and is not a cloud database.
+- The PIN is a convenience lock on this device, not secure server authentication. Anyone with browser/devtools access may be able to inspect local data. Do not store highly sensitive data.
+- No automatic bank feeds, tax filing, invoice e-mailing, live traffic/ETA, payment processing or multi-user permissions. Delivery time and distance must be checked in a maps app and entered manually.
+- The app is an operational ledger, not certified accounting software. Validate records with your accountant/tax professional.
+- Back up regularly using Reports → JSON backup. Keep a copy outside the phone.
 
-## Important limitations
-This is a local prototype, not a cloud accounting platform. It has no bank sync, multi-user access, authentication, cloud backup, tax compliance, or server database. Back up regularly. Financial totals are based only on entered data. Internal transfers should not be entered as income/expense; cross-workspace business withdrawals need linked transfer accounting in a future release. Review records before relying on reports.
+## Publish with GitHub Pages
+Upload the contents of this folder (not the parent folder) to the repository root. In Settings → Pages, select Deploy from a branch, `main`, `/ (root)`.
 
-
-## Delivery & Driver Pay (V4 update)
-
-The Business workspace includes a delivery calculator. Configure the agreed base fee, hourly driving rate, per-kilometre rate and waiting rate. Enter one-way distance and driving minutes; enable return trip to double both. Tolls/parking are added. The calculated driver pay is included in a WhatsApp order message, and deliveries are saved locally.
-
-Important: this build does not automatically retrieve live traffic or route duration. Enter the estimate after checking Google Maps using the route button. Rates are configurable and are not presented as universal market rates.
+## Data compatibility
+The app retains the existing `bc_pro_v2` localStorage key so earlier data in the same browser may be picked up. Make a JSON backup before replacing a deployed version.

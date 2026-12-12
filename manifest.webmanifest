@@ -1,1 +1,9 @@
-{"name":"Business Control","short_name":"BC Control","start_url":"./index.html","display":"standalone","background_color":"#f3f6f4","theme_color":"#102a23","icons":[]}
+{
+  "name": "Business Control Pro",
+  "short_name": "BC Pro",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#102a23",
+  "theme_color": "#102a23",
+  "description": "Business and personal finance control workspace"
+}
