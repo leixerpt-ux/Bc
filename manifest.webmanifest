@@ -1,0 +1,10 @@
+{
+  "name": "BUSINESS CONTROL",
+  "short_name": "Business Ctrl",
+  "description": "Ventas, inventario, clientes y entregas.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f4",
+  "theme_color": "#102a23",
+  "icons": []
+}
